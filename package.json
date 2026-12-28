@@ -1,0 +1,40 @@
+{
+  "name": "clareza-financeira",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/pdf-assets.mjs && next dev",
+    "build": "node scripts/pdf-assets.mjs && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:gemini": "node --import tsx scripts/smoke-gemini.mjs",
+    "test:gemini:large": "node --import tsx scripts/smoke-gemini.mjs --large"
+  },
+  "dependencies": {
+    "@google/genai": "3.12.0",
+    "@quirekit/lit-doc": "0.4.0",
+    "lucide-react": "^0.577.0",
+    "next": "16.5.3",
+    "papaparse": "^5.5.3",
+    "pdfjs-dist": "6.5.438",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "read-excel-file": "9.3.33",
+    "server-only": "^0.0.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.0",
+    "@types/node": "^24.0.0",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
